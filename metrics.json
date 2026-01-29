@@ -1,0 +1,30 @@
+{
+  "counts": {
+    "dataset1_records": 1050,
+    "dataset2_records": 1123,
+    "dataset1_matched_records": 435,
+    "dataset2_matched_records": 430
+  },
+  "metrics": {
+    "match_rate_dataset1_to_dataset2": 0.4142857142857143,
+    "pct_unmatched_dataset1": 0.5857142857142857,
+    "pct_unmatched_dataset2": 0.6170970614425646,
+    "pct_unmatched_overall": 0.601932811780948,
+    "pct_one_to_many_dataset1": 0.02761904761904762,
+    "avg_matches_per_matched_dataset1_record": 1.1080459770114943,
+    "avg_match_score": 0.9238815435684646,
+    "location_overlap_rate_among_matches": 1.0
+  },
+  "thresholds": {
+    "name_min": 0.8,
+    "name_high": 0.95,
+    "score_min": 0.8,
+    "name_w": 0.75,
+    "loc_w": 0.25,
+    "within_best": 0.02
+  },
+  "notes": {
+    "location_overlap_definition": "Exact equality after normalization for each component: street, city, state, country, postal. Column overlapping_locations lists the components that match.",
+    "matching_rows": "Output includes one row per dataset1 record x matched dataset2 record. Unmatched dataset1 records appear with empty dataset2 columns."
+  }
+}
